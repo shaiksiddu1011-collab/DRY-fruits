@@ -1,0 +1,5 @@
+import type {Metadata} from "next";
+import "./globals.css";
+import {StoreHeader} from "@/components/store-header";
+export const metadata:Metadata={title:"JNS Dry Fruits | Naturally Better",description:"Premium dry fruits, nuts and wholesome snacks in Chilakaluripet and nearby areas."};
+export default function RootLayout({children}:{children:React.ReactNode}){return <html lang="en"><body><StoreHeader/>{children}<footer className="footer"><div className="wrap footer-grid"><div><div className="brand">JNS <span>DRY FRUITS</span></div><p>Goodness in every handful.</p></div><div><b>Visit & enquiries</b><p>Chilakaluripet, Andhra Pradesh</p><p>Retail · Bulk · Gift packs</p></div><div><b>Explore</b><p><a href="/shop">Shop</a> · <a href="/wholesale">Wholesale</a> · <a href="/login">Account</a></p></div></div></footer></body></html>}
